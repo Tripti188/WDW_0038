@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Digital Gaming Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header>
+        <div class="navbar">
+            <div class="nav-logo">
+                <a href="#genre-all" class="logo-text">
+                    <i class="fa-solid fa-gamepad"></i> GAME<span>ZONE</span>
+                </a>
+            </div>
+
+            <nav class="nav-links">
+                <a href="#featured" class="active">Store</a>
+                <a href="#categories">Categories</a>
+                <a href="#deals">Deals</a>
+                <a href="#community">Community</a>
+            </nav>
+
+            <div class="nav-search">
+                <input type="text" placeholder="Search games, genres, studios..." class="search-input">
+                <button class="search-btn" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#" class="action-btn"><i class="fa-regular fa-heart"></i> Wishlist</a>
+                <a href="#" class="action-btn cart-btn"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+                <a href="#" class="login-btn">Sign In</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero-section">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <span class="badge">FEATURED RELEASE</span>
+                <h1>Cyber Strike: Neon Horizon</h1>
+                <p>Dive into an open-world tactical action RPG with next-gen visuals, co-op raids, and dynamic story choices.</p>
+                <div class="hero-buttons">
+                    <a href="#featured" class="btn-primary">Buy Now — ₹1,999</a>
+                    <a href="#deals" class="btn-secondary">Browse Deals</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filterable Catalog Wrapper -->
+    <div class="catalog-wrapper" id="categories">
+        <!-- Invisible :target anchors -->
+        <span id="genre-all" class="filter-anchor"></span>
+        <span id="genre-action" class="filter-anchor"></span>
+        <span id="genre-rpg" class="filter-anchor"></span>
+        <span id="genre-racing" class="filter-anchor"></span>
+        <span id="genre-esports" class="filter-anchor"></span>
+        <span id="genre-indie" class="filter-anchor"></span>
+        <span id="genre-free" class="filter-anchor"></span>
+        <span id="genre-horror" class="filter-anchor"></span>
+        <span id="genre-strategy" class="filter-anchor"></span>
+        <span id="genre-sports" class="filter-anchor"></span>
+        <span id="genre-coop" class="filter-anchor"></span>
+
+        <!-- Genre Filter Strip -->
+        <section class="genre-bar">
+            <a href="#genre-all" class="genre-pill default-active">All Games</a>
+            <a href="#genre-action" class="genre-pill">Action</a>
+            <a href="#genre-rpg" class="genre-pill">RPG</a>
+            <a href="#genre-racing" class="genre-pill">Racing</a>
+            <a href="#genre-esports" class="genre-pill">Esports</a>
+            <a href="#genre-indie" class="genre-pill">Indie</a>
+            <a href="#genre-free" class="genre-pill">Free to Play</a>
+            <a href="#genre-horror" class="genre-pill">Horror</a>
+            <a href="#genre-strategy" class="genre-pill">Strategy</a>
+            <a href="#genre-sports" class="genre-pill">Sports</a>
+            <a href="#genre-coop" class="genre-pill">Co-op</a>
+        </section>
+
+        <!-- Featured Games Grid -->
+        <main class="store-section" id="featured">
+            <div class="section-header">
+                <h2>Trending &amp; Featured</h2>
+                <a href="#deals" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="game-grid">
+                <article class="game-card" data-genre="esports action">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">-40%</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Esports / FPS</div>
+                        <h3>Apex Arena Pro</h3>
+                        <div class="price-row">
+                            <span class="old-price">₹1,499</span>
+                            <span class="new-price">₹899</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="free action esports">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">FREE</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Battle Royale</div>
+                        <h3>Shadow Protocol X</h3>
+                        <div class="price-row">
+                            <span class="new-price">Free to Play</span>
+                        </div>
+                        <a href="#" class="buy-btn">Play Now</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="rpg action">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">-25%</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Action RPG</div>
+                        <h3>Eldergate Chronicles</h3>
+                        <div class="price-row">
+                            <span class="old-price">₹2,999</span>
+                            <span class="new-price">₹2,249</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="racing">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">-50%</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Racing / Sim</div>
+                        <h3>Velocity GT 2026</h3>
+                        <div class="price-row">
+                            <span class="old-price">₹1,999</span>
+                            <span class="new-price">₹999</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="indie rpg">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=80');">
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Retro / Indie</div>
+                        <h3>Pixel Quest Legends</h3>
+                        <div class="price-row">
+                            <span class="new-price">₹499</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="rpg strategy">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">-30%</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Strategy / Sci-Fi</div>
+                        <h3>Starfleet Command</h3>
+                        <div class="price-row">
+                            <span class="old-price">₹1,799</span>
+                            <span class="new-price">₹1,259</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="action indie horror">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">-60%</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Horror / Survival</div>
+                        <h3>Nightfall Asylum</h3>
+                        <div class="price-row">
+                            <span class="old-price">₹1,299</span>
+                            <span class="new-price">₹519</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="indie action free coop">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?auto=format&fit=crop&w=600&q=80');">
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Adventure / Co-op</div>
+                        <h3>Driftwood Odyssey</h3>
+                        <div class="price-row">
+                            <span class="new-price">₹799</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="horror action indie">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">-35%</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Horror / Survival</div>
+                        <h3>Hollow Signal</h3>
+                        <div class="price-row">
+                            <span class="old-price">₹1,199</span>
+                            <span class="new-price">₹779</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="strategy rpg">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">-20%</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Strategy / Tactical</div>
+                        <h3>Ironfront Empire</h3>
+                        <div class="price-row">
+                            <span class="old-price">₹1,999</span>
+                            <span class="new-price">₹1,599</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="sports esports">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">-45%</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Sports / Simulation</div>
+                        <h3>Striker League 26</h3>
+                        <div class="price-row">
+                            <span class="old-price">₹3,499</span>
+                            <span class="new-price">₹1,924</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="coop action free">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1580327344181-c1163234e5a0?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">FREE</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Co-op / Shooter</div>
+                        <h3>Vanguard Squad</h3>
+                        <div class="price-row">
+                            <span class="new-price">Free to Play</span>
+                        </div>
+                        <a href="#" class="buy-btn">Play Now</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="racing sports">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">-30%</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Racing / Arcade</div>
+                        <h3>Midnight Drift Club</h3>
+                        <div class="price-row">
+                            <span class="old-price">₹1,499</span>
+                            <span class="new-price">₹1,049</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="strategy indie coop">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80');">
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Strategy / Cyber</div>
+                        <h3>NetRunner Protocol</h3>
+                        <div class="price-row">
+                            <span class="new-price">₹699</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="horror coop">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">-50%</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Co-op / Horror</div>
+                        <h3>Deadwatch Station</h3>
+                        <div class="price-row">
+                            <span class="old-price">₹1,599</span>
+                            <span class="new-price">₹799</span>
+                        </div>
+                        <a href="#" class="buy-btn">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-genre="sports racing free">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?auto=format&fit=crop&w=600&q=80');">
+                        <span class="discount-tag">FREE</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="genre-tag">Sports / Arena</div>
+                        <h3>Turbo Ball Arena</h3>
+                        <div class="price-row">
+                            <span class="new-price">Free to Play</span>
+                        </div>
+                        <a href="#" class="buy-btn">Play Now</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Special Weekend Deals Banner -->
+            <section class="deals-banner" id="deals">
+                <div class="deals-text">
+                    <span class="badge">WEEKEND SALE</span>
+                    <h2>Save up to 70% on Top Titles</h2>
+                    <p>Grab bestselling action, racing, and indie bundles before the timer runs out.</p>
+                </div>
+                <a href="#genre-all" class="btn-primary">Claim Deals</a>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer id="community">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#genre-all" class="logo-text">
+                    <i class="fa-solid fa-gamepad"></i> GAME<span>ZONE</span>
+                </a>
+                <p>Your destination for PC &amp; console digital games, seasonal sales, and community hubs.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Store</h4>
+                <a href="#genre-all">Featured Games</a>
+                <a href="#deals">Special Offers</a>
+                <a href="#categories">Top Genres</a>
+                <a href="#">Gift Cards</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Refund Policy</a>
+                <a href="#">Account Security</a>
+                <a href="#">Contact Us</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Community</h4>
+                <a href="#">Discord</a>
+                <a href="#">YouTube</a>
+                <a href="#">Twitch</a>
+                <a href="#">Forums</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 GameZone Digital Store | Built with pure HTML &amp; CSS for academic coursework</p>
+        </div>
+    </footer>
+
+</body>
+</html>
